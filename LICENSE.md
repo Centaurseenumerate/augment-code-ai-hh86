@@ -1,4 +1,4 @@
-# 
+# Lightweight Augment Code themes. Featuring explainable-AI and community-support — optimized for maximum performance and efficiency.
 
 
 
